@@ -120,6 +120,7 @@ p { color: var(--muted); }
 }
 
 #men-haqimda p { max-width: 58ch; font-size: 1.1rem; }
+.bio-copy p + p { margin-top: .9rem; }
 
 #loyihalar {
   display: grid;
