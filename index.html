@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baxitbay Akpolatov — shaxsiy portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Asosiy menyu">
+      <button id="menu-toggle" type="button" aria-controls="main-menu" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+        Menyu
+      </button>
+      <ul id="main-menu">
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#men-haqimda">Men haqimda</a></li>
+        <li><a href="#loyihalar">Loyihalar</a></li>
+        <li><a href="#boglanish">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-sarlavha">
+      <h1 id="hero-sarlavha">Baxitbay Akpolatov</h1>
+      <p>Tadbirkor, o‘qituvchi va mentor</p>
+      <a href="#boglanish">Bog‘lanish</a>
+    </section>
+
+    <section id="men-haqimda" aria-labelledby="haqimda-sarlavha">
+      <h2 id="haqimda-sarlavha">Men haqimda</h2>
+      <p>Men Nukusda tadbirkorlik va ta’lim bilan shug‘ullanaman. BDA Holding asosiy faoliyat yo‘nalishlarimdan biri. Shuningdek, tadbirkorlarga mentorlik qilaman.</p>
+    </section>
+
+    <section id="loyihalar" aria-labelledby="loyihalar-sarlavha">
+      <h2 id="loyihalar-sarlavha">Loyihalar</h2>
+      <article>
+        <h3>Birinchi loyiha</h3>
+        <p>Bu yerga loyihaning maqsadi yoziladi.</p>
+      </article>
+      <article>
+        <h3>Ikkinchi loyiha</h3>
+        <p>Bu yerga loyihadagi hissam yoziladi.</p>
+      </article>
+      <article>
+        <h3>Uchinchi loyiha</h3>
+        <p>Bu yerga loyiha natijasi yoziladi.</p>
+      </article>
+    </section>
+
+    <section id="boglanish" aria-labelledby="boglanish-sarlavha">
+      <h2 id="boglanish-sarlavha">Bog‘lanish</h2>
+      <form id="contact-form" aria-describedby="contact-note" hidden>
+        <p id="contact-note">Bu sinov formasi. Xabar hech qayerga yuborilmaydi.</p>
+        <label for="contact-name">Ismingiz</label>
+        <input id="contact-name" name="name" autocomplete="name" required>
+        <label for="contact-email">Email manzilingiz</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        <label for="contact-message">Xabaringiz</label>
+        <textarea id="contact-message" name="message" rows="4" required></textarea>
+        <button type="submit">Yuborish</button>
+        <p id="contact-error" role="alert"></p>
+        <p id="contact-status" role="status" tabindex="-1"></p>
+      </form>
+      <ul>
+        <li><a href="mailto:portfolio@example.com">Email (namuna)</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
