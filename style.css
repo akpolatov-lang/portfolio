@@ -209,6 +209,34 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 [hidden] { display: none !important; }
 
+#site-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: .6rem;
+}
+
+#language-picker {
+  grid-column: 2;
+  grid-row: 1;
+  max-width: 100%;
+  margin-block: .6rem;
+}
+
+#site-language {
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding-inline: .6rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: var(--white);
+  color: var(--ink);
+  font: 650 .95rem var(--sans);
+  cursor: pointer;
+}
+
+#site-language:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 #menu-toggle {
   display: inline-flex;
   align-items: center;
@@ -234,6 +262,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 #menu-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 @media (max-width: 48rem) {
+  #menu-toggle { justify-self: start; }
+  #main-menu { grid-column: 1 / -1; }
   #men-haqimda { grid-template-columns: minmax(0, 1fr); }
   #loyihalar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
